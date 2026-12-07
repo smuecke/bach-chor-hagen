@@ -1,32 +1,7 @@
-- date: "04.11.2026"
-  time: "19:30"
-  weekday: Mittwoch
-- date: "04.11.2026"
-  time: "21:30"
-  weekday: Mittwoch
-  notes: "🍕🍻, Probenraum HdB"
-  important: true
-- date: "11.11.2026"
-  time: "19:30"
-  weekday: Mittwoch
-- date: "11.11.2026"
-  time: "21:30"
+- date: "09.12.2026"
+  time: "18:30"
   weekday: Mittwoch
   notes: "(Vorstandssitzung)"
-- date: "18.11.2026"
-  time: "19:30"
-  weekday: Mittwoch
-- date: "25.11.2026"
-  time: "19:30"
-  weekday: Mittwoch
-- date: "02.12.2026"
-  time: "19:30"
-  weekday: Mittwoch
-- date: "02.12.2026"
-  time: "21:30"
-  weekday: Mittwoch
-  notes: "🍕🍻, Probenraum HdB"
-  important: true
 - date: "09.12.2026"
   time: "19:30"
   weekday: Mittwoch
@@ -39,16 +14,10 @@
   time: "19:30"
   weekday: Mittwoch
   notes: "Konzert Carol Service, Heilig-Geist-Kirche, Willdestraße 19, 58093 Hagen, Deutschland"
-- date: "23.12.2026"
-  time: "19:30"
-  weekday: Mittwoch
-- date: "23.12.2026"
-  time: "21:30"
-  weekday: Mittwoch
-  notes: "(Vorstandssitzung)"
 - date: "13.01.2027"
   time: "19:30"
   weekday: Mittwoch
+  notes: "Chorprobe mit Teamabend, Probenraum HdB"
 - date: "20.01.2027"
   time: "19:30"
   weekday: Mittwoch
@@ -316,13 +285,19 @@
 - date: "15.12.2027"
   time: "19:30"
   weekday: Mittwoch
+- date: "19.12.2027"
+  time: ""
+  weekday: Sonntag
+  notes: "Weihnachtskonzert?"
+  important: true
+- date: "22.12.2027"
+  time: ""
+  weekday: Mittwoch
+  notes: "Bach-Chor & Friends im Museum?"
+  important: true
 - date: "22.12.2027"
   time: "19:30"
   weekday: Mittwoch
-- date: "22.12.2027"
-  time: "21:30"
-  weekday: Mittwoch
-  notes: "(Vorstandssitzung)"
 - date: "29.12.2027"
   time: "19:30"
   weekday: Mittwoch
